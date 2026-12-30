@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript საშინაო დავალებები</title>
+    <link rel="stylesheet" href="15.css">
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="input-bar">
+            <input type="text" id="firstNameInput" placeholder="Name">
+            <input type="text" id="lastNameInput" placeholder="Last name">
+            <input type="text" id="codeInput" placeholder="Code / Extra">
+            <button id="saveBtn" onclick="saveProfile()">save</button>
+        </div>
+
+        <div id="profileCard" class="profile-card hidden">
+            <div class="avatar-icon">
+                <svg viewBox="0 0 24 24" width="80" height="80" fill="#1a1a1a">
+                    <circle cx="12" cy="4" r="2.5"/>
+                    <path d="M15.5 8h-7c-.8 0-1.5.7-1.5 1.5v5.5h2v7h2.5v-5h1v5H15v-7h2V9.5c0-.8-.7-1.5-1.5-1.5z"/>
+                </svg>
+            </div>
+            <p id="cardName">Name: </p>
+            <p id="cardLastName">Last name: </p>
+        </div>
+
+    <script src="15.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+$bg-main: #f3f3f1;
+$card-bg: #f8f8f6;
+$border-color: #cccccc;
+$text-dark: #222222;
+$accent-blue: #2563eb;
+
+{
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: $bg-main;
+    color: $text-dark;
+    padding: 15px;
+}
+
+.wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.input-bar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 35px;
+
+    input {
+        flex: 1;
+        padding: 6px 10px;
+        border: 1px solid $border-color;
+        border-radius: 3px;
+        background-color: #ffffff;
+        font-size: 14px;
+    }
+
+    button {
+        padding: 6px 16px;
+        border: 1px solid $border-color;
+        background-color: #efefef;
+        border-radius: 3px;
+        cursor: pointer;
+        font-size: 14px;
+
+        &:hover {
+            background-color: #e2e2e2;
+        }
+    }
+}
+
+.profile-card {
+    width: 260px;
+    margin: 0 auto 40px auto;
+    padding: 30px 20px;
+    background-color: $card-bg;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+
+    &.hidden {
+        display: none;
+    }
+
+    .avatar-icon {
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.6;
+        color: #333;
+    }
+}
+
+.tasks-section {
+    border-top: 1px solid #ddd;
+    padding-top: 25px;
+    text-align: center;
+
+    h2 {
+        margin-bottom: 20px;
+        font-size: 1.3rem;
+    }
+
+    .tasks-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .task-box {
+        background: #ffffff;
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 12px;
+
+        h3 {
+            font-size: 0.95rem;
+        }
+
+        button {
+            background-color: $accent-blue;
+            color: #ffffff;
+            border: none;
+            padding: 8px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 500;
+
+            &:hover {
+                background-color: darken($accent-blue, 8%);
+            }
+        }
+    }
+
+    .output-box {
+        background: #ffffff;
+        padding: 15px;
+        border-radius: 8px;
+        border: 1px solid #e0e0e0;
+        font-size: 15px;
+        white-space: pre-line;
+        min-height: 60px;
+    }
+}

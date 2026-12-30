@@ -1,0 +1,72 @@
+$bg-color: #f4f7f6;
+$card-bg: #ffffff;
+$primary-color: #2563eb;
+$primary-hover: #1d4ed8;
+$text-dark: #1f2937;
+$text-muted: #64748b;
+
+{
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: $bg-color;
+    color: $text-dark;
+    padding: 2rem;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+}
+
+.subtitle {
+    color: $text-muted;
+    margin-bottom: 2.5rem;
+}
+
+.tasks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.task-card {
+    background-color: $card-bg;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+
+    h3 {
+        font-size: 1.1rem;
+    }
+
+    button {
+        background-color: $primary-color;
+        color: #ffffff;
+        border: none;
+        padding: 0.7rem 1.2rem;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+
+        &:hover {
+            background-color: $primary-hover;
+        }
+    }
+}
